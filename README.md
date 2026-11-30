@@ -7,7 +7,7 @@
 
 Annotate text datasets with labelled spans in Jupyter and other notebook environments.
 
-spanmark shows one document at a time, allowing you to add, remove, or relabel spans and then accept, reject, or ignore the document.
+spanmark is a Python notebook widget that shows one document at a time, allowing you to add, remove, or relabel spans and then accept, reject, or ignore the document.
 Every change is autosaved to JSONL, so annotation can stop and resume across sessions without losing work.
 It runs in Jupyter Notebook, JupyterLab, VS Code, Google Colab, marimo, and other [anywidget](https://anywidget.dev/)-compatible environments.
 
